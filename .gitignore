@@ -1,0 +1,5 @@
+venv/
+.venv/
+sentence_index/
+.DS_Store
+default.sqlite
